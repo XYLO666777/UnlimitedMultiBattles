@@ -84,7 +84,7 @@
     RunningTimeLeftMessage := "Time left: " 
     RunningOnFinishMessage = On finish:
     RunningOnFinishOptions = Bring game to front|Bring this window to front|Don't disturb me
-    RunningOnFinishCheckbox = Sleep computer
+    RunningOnFinishCheckbox = Sleep phone 
     StopButton = Cancel
 
     ResultHeaderSuccess = Completed!
@@ -120,7 +120,7 @@
     Gui, Main:Add, GroupBox,  w350 h65 Section, %TeamHeader%
     Gui, Main:Font, s10 norm
     Gui, Main:Add, Text, xp+10 yp+20 w270, %InfoTeam%
-    Gui, Main:Add, Button, w50 xp+280 yp-5 Center gGoToGame vTeamButton, Open`nGame
+    Gui, Main:Add, Button, w50 xp+2800 yp-5 Center gGoToGame vTeamButton, Open`nGame
     Gui, Main:Font, s2
     Gui, Main:Add, Text, xs,
     Gui, Main:Font, s10 bold
@@ -139,7 +139,7 @@
     Gui, Main:Add, Edit, ys+10 w65 h35 Right gOnBattleChangedByEdit vEditBattles +Limit3 +Number, % Settings.battles
     Gui, Main:Add, UpDown, ys Range1-999 vUpDownBattles gOnBattleChangedByUpDown, % Settings.battles
     Gui, Main:Font, s14 bold
-    Gui, Main:Add, Text, xp+80 ys+20, battles
+    Gui, Main:Add, Text, xp+800 ys+20, battles
 
     Gui, Main:Tab, 2
     Gui, Main:Font, s1
@@ -789,7 +789,6 @@ FillCalculatedResults(calculatedResults){
     extratext := FormatNumber(calculatedResults.energy) . " energy" . "  -->  " . FormatNumber(calculatedResults.silver) . " silver"
     GuiControl,, CalculatedExtra, %extratext%
 }
-
 UpdateDuration(){
     global Settings
     global calculatedResults
